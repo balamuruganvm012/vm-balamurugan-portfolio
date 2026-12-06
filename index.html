@@ -123,6 +123,14 @@ nav a.l.on{background:var(--ink);color:var(--bg)}
 .card h3{font-size:1.3rem;margin-bottom:10px}
 ul.plain{margin:0;padding-left:20px}ul.plain li{margin-bottom:10px}
 
+.plinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.plinks a{font-weight:700;font-size:.9rem;text-decoration:none;padding:7px 16px;border-radius:999px;border:2px solid var(--ink);transition:transform .2s}
+.plinks a:first-child{background:var(--btn);color:var(--btn-ink);border-color:var(--btn)}
+.plinks a:hover{transform:translateY(-2px)}
+.certs .card{padding:20px 22px;border-top-width:6px}
+.certs .card:nth-child(4){--pc:var(--c5)}.certs .card:nth-child(5){--pc:var(--c6)}.certs .card:nth-child(6){--pc:var(--c2)}
+.certs .card h3{font-size:1.1rem;margin-bottom:8px}
+.certs .card p{margin:0;color:var(--muted);font-size:.95rem}
 .badge{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:.85rem;color:var(--muted);margin-bottom:12px}
 .badge::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c3);animation:pulse 2s ease-out infinite;--pc:var(--c3)}
 .now .card p{margin-bottom:0}
@@ -201,6 +209,9 @@ footer::before{content:"";display:block;height:5px;background:var(--rainbow);bac
 <section id="projects"><div class="wrap">
   <h2 class="rv">Projects</h2>
   <div class="cards rv">
+    <article class="card"><h3>AI-powered self-healing data pipeline</h3><p>Team project (4 members). A Streamlit web app where users upload CSV or Excel data, prepare it automatically (missing values, encoding, scaling), detect whether the task is regression or classification, compare models and generate predictions.</p>
+      <ul class="tags"><li>Python</li><li>Streamlit</li><li>Scikit-learn</li><li>Pandas</li><li>Plotly</li></ul>
+      <div class="plinks"><a href="https://github.com/GiriWeb/ai-self-healing-data-pipeline" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://ai-self-healing-data-pipeline-hv9yrtx6ydoqqqrlgxdkvn.streamlit.app/" target="_blank" rel="noopener noreferrer">Live app</a></div></article>
     <article class="card"><h3>AI-based flood alert system</h3><p>Smart India Hackathon 2026. Worked in a team on an AI-driven idea to warn people about floods early using data.</p>
       <ul class="tags"><li>AI</li><li>Data</li><li>Teamwork</li></ul></article>
     <article class="card"><h3>Email cybersecurity solution</h3><p>Smart India Hackathon 2025. Took part in building an approach to protect users from threats delivered by email.</p>
@@ -226,10 +237,14 @@ footer::before{content:"";display:block;height:5px;background:var(--rainbow);bac
     <li><h3>Secondary (10th, CBSE)</h3><p class="when">Amirta Vidyalayam · 2021–22</p><p>66%</p></li>
   </ul>
   <h2 style="margin-top:56px">Certifications</h2>
-  <ul class="plain">
-    <li><strong>Google Data Analytics Professional Certificate</strong> (Coursera): Foundations; Ask Questions to Make Data-Driven Decisions; Prepare Data for Exploration; Process Data from Dirty to Clean; Analyze Data to Answer Questions.</li>
-    <li><strong>Pandas for Data Analysts: Leveraging Python with Confidence</strong> (Coursera)</li>
-  </ul>
+  <div class="cards certs">
+    <article class="card"><h3>Foundations: Data, Data, Everywhere</h3><p>Google Data Analytics Professional Certificate · Coursera</p></article>
+    <article class="card"><h3>Ask Questions to Make Data-Driven Decisions</h3><p>Google Data Analytics Professional Certificate · Coursera</p></article>
+    <article class="card"><h3>Prepare Data for Exploration</h3><p>Google Data Analytics Professional Certificate · Coursera</p></article>
+    <article class="card"><h3>Process Data from Dirty to Clean</h3><p>Google Data Analytics Professional Certificate · Coursera</p></article>
+    <article class="card"><h3>Analyze Data to Answer Questions</h3><p>Google Data Analytics Professional Certificate · Coursera</p></article>
+    <article class="card"><h3>Pandas for Data Analysts: Leveraging Python with Confidence</h3><p>Coursera</p></article>
+  </div>
 </div></section>
 
 <section id="contact"><div class="wrap contact rv">
